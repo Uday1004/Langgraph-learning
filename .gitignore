@@ -1,0 +1,22 @@
+# Virtual environment (pip install se dobara ban jaata hai)
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets (API keys)
+.env
+
+# Local databases (SQLite memory, ChromaDB)
+*.sqlite
+*.sqlite3
+*.db
+chroma_db/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

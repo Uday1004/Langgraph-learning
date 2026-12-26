@@ -1,0 +1,29 @@
+add to cart() ["item1", "item2", ...]
+
+check_inventory()*
+
+stock_reserve() -> stock ko server in case payment fail then move back
+
+payment()
+
+check_payment()*
+
+payment_succuess() -> "order placed"
+payment_faild() -> "order cancel" -> inventory again +1
+out_of_stock -> "not availbe this time"
+--------------------------------------------------
+# state
+order_item []
+tries
+worked_at
+logs
+--------------------------------------------------
+# 2 routing function - 
+add_to_cart() node ke bad
+check_inventory() - meri marzi se bana raha hu 
+payment node ke bad
+check_payment()*
+--------------------------------------------------
+
+START - ADD TO cart
+END - payment_succuess / PAYMENT_FAILED / out_of_stock
